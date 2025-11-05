@@ -184,19 +184,19 @@ XFLR5App::XFLR5App(int &argc, char** argv) : QApplication(argc, argv)
         }
     }
 
-    if(!bProjectFile)
-    {
-        if(pMainFrame->bAutoLoadLast())
-        {
-            pMainFrame->loadLastProject();
-        }
-    }
-#else
-    if(pMainFrame->bAutoLoadLast() && !MainFrame::projectName().length())
-    {
-        // if nothing has been loaded, load the last project file
-        pMainFrame->onLoadLastProject();
-    }
+//    if(!bProjectFile)
+//    {
+//        if(pMainFrame->bAutoLoadLast())
+//        {
+//            pMainFrame->loadLastProject();
+//        }
+//    }
+//#else
+//    if(pMainFrame->bAutoLoadLast() && !MainFrame::projectName().length())
+//    {
+//        // if nothing has been loaded, load the last project file
+//        pMainFrame->onLoadLastProject();
+//    }
 #endif
 
     addStandardBtnStrings();

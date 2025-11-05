@@ -1,0 +1,6 @@
+Warning: QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-jules'
+XFLR5App constructor: start
+XFLR5App constructor: loading last project
+Warning: This plugin does not support propagateSizeHints()
+XFLR5App constructor: end
+Warning: composeAndFlush: QOpenGLContext creation failed
